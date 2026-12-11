@@ -1,0 +1,24 @@
+{
+  "name": "game-claimer",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "claim": "tsx src/index.ts",
+    "typecheck": "tsc",
+    "claim:headless": "HEADLESS=true npm run claim"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "puppeteer-core": "^24.43.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "type": "module",
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

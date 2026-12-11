@@ -1,0 +1,4 @@
+node_modules/
+chrome-profile/
+epic-device-auth.json
+.env
